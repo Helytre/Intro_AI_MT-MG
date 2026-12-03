@@ -23,7 +23,7 @@ def SVM_svc(dataset):
     }),
     ("SVM_tuned",{
         "C":1.0, 
-        "kernel":'rbf', 
+        "kernel":'linear', 
         "degree":3, 
         "gamma":'scale', 
         "coef0":0.0, 
