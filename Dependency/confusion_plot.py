@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 
-CLASS_LABELS = ["Fatal", "Serious", "Slight"]
+CLASS_LABELS = ["1 : severe", "2 : moderate", "3 : light"]
 
 
 CMAP = LinearSegmentedColormap.from_list("cm_blues", ["#f4f8fc", "#9ecae1", "#3a7dbf", "#0b3a75"])
