@@ -62,6 +62,6 @@ def H_Grad_Boosting(dataset, PCA):
         H_Grad_Boost.fit(dataset["training_data_X"],dataset["training_data_Y"])
         H_Grad_Boost_Y = H_Grad_Boost.predict(dataset["testing_data_X"])
 
-        result.append((args[0],accuracy_score(dataset["testing_data_Y"], H_Grad_Boost_Y),f1_score(dataset["testing_data_Y"], H_Grad_Boost_Y, average="macro")))
+        result.append((args[0],accuracy_score(dataset["testing_data_Y"], H_Grad_Boost_Y),f1_score(dataset["testing_data_Y"], H_Grad_Boost_Y, average="macro"),confusion_matrix(dataset["testing_data_Y"], H_Grad_Boost_Y)))
 
     return(result)
